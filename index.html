@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Motivation Hub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page1">
+    <div class="overlay">
+      <div class="container">
+        <h1>Welcome ✨</h1>
+
+        <p class="question">Are you following my motivation page?</p>
+
+        <input type="text" id="username" placeholder="Enter your name" />
+
+        <button onclick="goToNextPage()">Continue</button>
+      </div>
+    </div>
+
+    <script>
+      function goToNextPage() {
+        const name = document.getElementById("username").value;
+
+        if (name.trim() === "") {
+          alert("Please enter your name.");
+          return;
+        }
+
+        localStorage.setItem("visitorName", name);
+        window.location.href = "motivation.html";
+      }
+    </script>
+  </body>
+</html>

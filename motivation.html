@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Motivation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page2">
+    <div class="overlay">
+      <div class="motivation-box">
+        <h1 id="greeting"></h1>
+
+        <p>
+          Life doesn't always move at the pace we expect, and sometimes it feels
+          like everyone else is getting ahead while we're still figuring things
+          out. But growth is not a race. Every small step you take today
+          matters, even if nobody notices it yet. The late nights, the effort,
+          the mistakes, and the lessons are all part of your journey. Keep
+          showing up for yourself. Keep believing that your hard work will pay
+          off. You have already survived difficult days before, and you are
+          stronger than you think. Don't give up on your dreams simply because
+          they take time. The person you want to become is being built through
+          the challenges you're facing right now. Keep going—you can do this. 🌟
+        </p>
+
+        <a href="index.html">
+          <button>Back</button>
+        </a>
+      </div>
+    </div>
+
+    <script>
+      const name = localStorage.getItem("visitorName");
+      document.getElementById("greeting").innerHTML = `Hello ${name}! 💖`;
+    </script>
+  </body>
+</html>
